@@ -123,3 +123,4 @@ The traverse workspace adjusts terrestrial observations with angle and distance 
 Leica Infinity and Leica Geosystems are trademarks of Leica Geosystems AG. This page describes the official Windows software; file formats and tools belong to their respective owners.
 
 <!-- m:fb13fe7da1 -->
+
